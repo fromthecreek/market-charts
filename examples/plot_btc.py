@@ -14,7 +14,7 @@ import market_charts as mc
 
 DATA = ROOT / "data" / "btc_usd_daily.csv"
 OUT = ROOT / "docs"
-AS_OF = date(2026, 12, 6)
+AS_OF = date(2026, 12, 5)
 
 
 def load_series(path: Path):
@@ -37,8 +37,8 @@ def main():
     last = ys[-1]
     fig, ax = mc.figure(
         "Bitcoin price",
-        "Coinbase BTC-USD daily close, Jan 1, 2017 to Dec 6, 2026.",
-        callouts=[("teal", f"Latest close: {_usd(last)} on Dec 6, 2026")],
+        "Coinbase BTC-USD daily close, Jan 1, 2017 to Dec 5, 2026.",
+        callouts=[("teal", f"Latest close: {_usd(last)} on Dec 5, 2026")],
         source="Source: Coinbase Exchange, BTC-USD daily close.",
         size="wide",
         plot_right=1.15,

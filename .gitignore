@@ -12,3 +12,7 @@ venv/
 .idea/
 .vscode/
 out/
+.pytest_cache/
+
+# Local draft notes, do not publish
+NOTES.md
