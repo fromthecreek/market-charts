@@ -63,4 +63,4 @@ Navy `#0F2A36`, teal `#44C1C1`, mint `#9AEFDF`, and gray `#999999` for series. R
 
 ## License
 
-MIT License. Copyright (c) 2026 Kevin Lutz.
+Copyright (c) 2026 Kevin Lutz.
