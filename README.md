@@ -141,4 +141,4 @@ See [CHANGELOG.md](CHANGELOG.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-MIT License. Copyright (c) 2026 Kevin Lutz.
+MIT License. Copyright (c) 2026 Kevin L.
